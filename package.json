@@ -1,0 +1,21 @@
+{
+  "name": "ledgerline",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A deterministic replay engine for a marketplace payments ledger.",
+  "type": "module",
+  "scripts": {
+    "ledgerline": "node --disable-warning=ExperimentalWarning src/cli.ts",
+    "start": "node --disable-warning=ExperimentalWarning src/cli.ts serve",
+    "seed": "node --disable-warning=ExperimentalWarning src/cli.ts seed",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.ts\"",
+    "typecheck": "tsc"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.5",
+    "typescript": "7.0.2"
+  }
+}
